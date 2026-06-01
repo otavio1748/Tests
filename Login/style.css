@@ -1,0 +1,63 @@
+body {
+
+    background-color: rgb(1, 22, 66);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+
+}
+
+.login {
+
+    background-color: rgb(39, 39, 54);
+    width: 400px;
+    height: 475px;
+    align-items: center;
+    justify-content: center;
+    flex: center;
+    border-radius: 30px;
+    color: white;
+    
+}
+.nomeLog {
+
+    margin: 20px;
+}
+
+.nome {
+
+    
+    align-items: center;
+    justify-content: center;
+    flex: center;
+    margin: 30px;
+   
+}
+
+input {
+
+    border-color: grey;
+    border-radius: 30px;
+    width: 250px;
+    height: 30px;
+}
+
+.senha {
+
+    
+    align-items: center;
+    justify-content: center;
+    flex: center;
+    margin: 30px;
+}
+
+button {
+
+    background-color: rgb(173, 253, 173);
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    margin: 85px;
+}
+
+/*PAGINA DO TUTOR */
+
